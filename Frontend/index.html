@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Gestión de Citas</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="header-info">
+                    <h1>Gestión de Citas</h1>
+                    <p>Bienvenido, <span id="user-name">Usuario</span></p>
+                </div>
+                <div class="header-actions">
+                    <button id="logout-btn" class="btn-logout">Cerrar Sesión</button>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="form-container">
+                <h2>Agendar Nueva Cita</h2>
+                <form id="appointment-form">
+                    <div class="input-group">
+                        <label for="client_name">Nombre del Cliente</label>
+                        <input type="text" id="client_name" name="client_name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="service_type">Tipo de Servicio</label>
+                        <input type="text" id="service_type" name="service_type" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="date">Fecha</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="time">Hora</label>
+                        <input type="time" id="time" name="time" step="1800" required>
+                    </div>
+                    <button type="submit" class="btn-submit">Agendar Cita</button>
+                </form>
+                <div id="message-container"></div>
+            </div>
+
+            <div class="appointments-view">
+                <h2>Citas Agendadas</h2>
+                <button id="load-appointments" class="btn-secondary">Cargar Citas</button>
+                <div id="appointments-list" class="appointments-list">
+                    <p class="no-appointments">Aún no has cargado ninguna cita.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Sistema de Citas. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
